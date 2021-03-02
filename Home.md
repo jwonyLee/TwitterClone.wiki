@@ -1,1 +1,2 @@
-Welcome to the TwitterClone wiki!
+## 📝 새로 배운 점
+- [[타임라인|타임라인]]
